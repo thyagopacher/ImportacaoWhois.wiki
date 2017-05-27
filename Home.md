@@ -1,0 +1,1 @@
+Descompacte o arquivo zipado em visao e também outro que está na pasta control para tudo funcionar normalmente.
